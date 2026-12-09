@@ -1,0 +1,22 @@
+spring:
+    config:
+        import: optional:file:.env[.properties]
+    threads:
+        virtual:
+            enabled: true
+    mongodb:
+        #uri: mongodb://localhost:27017/product-db?authSource=admin
+        # Sintaxis: ${NOMBRE_VAR_ENTORNO : VALOR_POR_DEFECTO}
+        host: localhost
+        port: 27017
+        database: product-db
+        username: root
+        password: password
+        authentication-database: admin
+    web:
+        error:
+            include-message: always
+            include-stacktrace: never
+
+    server:
+        port: 8080
