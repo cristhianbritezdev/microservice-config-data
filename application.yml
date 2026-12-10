@@ -5,7 +5,10 @@ spring:
     config:
       server:
         git:
-          uri: file:///C:/git/cursos/spring-microservices/microservices-ecommerce/config-data
+#          uri: file:///C:/git/cursos/spring-microservices/microservices-ecommerce/config-data
+          uri: https://github.com/cristhianbritezdev/microservice-config-data.git
+          username: cristhianbritezdev
+          password: github_pat_11BC7ZKQY0fmpVdSqdm4zC_1D6N9eUiH0ddLLT0wjNBiRmLlkfHJxWHmemPZg5l
           clone-on-start: true
           default-label: main
 server:
