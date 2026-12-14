@@ -21,7 +21,7 @@ spring:
 # Mensaje de mantenimiento para el servicio de productos
 app:
     maintenance:
-         message: "MANTENIMIENTO PROGRAMADO PARA LAS 22:00H - SE ESTIMA RESTABLECIMIENTO A LAS 23:00h"
+         message: "Sistema Operativo"
 
 # Configuración de endpoints de administración:
 management:
