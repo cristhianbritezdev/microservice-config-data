@@ -17,5 +17,18 @@ spring:
         error:
             include-message: always
             include-stacktrace: never
+
+# Mensaje de mantenimiento para el servicio de productos
+app:
+    maintenance:
+         message: "Sistema Operativo - Versión 1.0"
+
+# Configuración de endpoints de administración
+management:
+    endpoints:
+        web:
+            exposure:
+                include: "refresh, health"
+
 server:
     port: 8080
